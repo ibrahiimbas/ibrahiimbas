@@ -7,30 +7,6 @@
 </div>
 
 ###
-<img src="https://github.com/user-attachments/assets/869dbeef-4e2d-4e6f-a763-9b7021f4503c" height="72" width="100%">
-
-<p align="center"><img src="https://github.com/user-attachments/assets/3b2fc438-62c9-4e74-83c5-beaeddfb4b04" width="72"/> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=3000&pause=5000&color=F70000FF&background=00060000&center=true&vCenter=true&width=512&height=64&lines=Tools+and+Languages" alt="Typing SVG" /></a>  <img src="https://github.com/user-attachments/assets/3b2fc438-62c9-4e74-83c5-beaeddfb4b04" width="72"/></p>
-
-###
-
-<div align="center">
-  <img src="https://cdn.simpleicons.org/unity/FFFFFF" height="40" alt="unity logo"  />
-  <img width="25" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="40" alt="csharp"  />
-  <img width="25" />
-  
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="40" alt="cplusplus"  />
-  <img width="25" />  
-
- <img src="https://github.com/user-attachments/assets/24cca59e-b339-43f7-96fb-d57734cb34e1" height="48" alt="hlsl"  />
-  <img width="25" />  
-
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender"  />
-   <img width="25" />  
-</div>
-
-###
 
 <img src="https://github.com/user-attachments/assets/869dbeef-4e2d-4e6f-a763-9b7021f4503c" height="72" width="100%">
 
