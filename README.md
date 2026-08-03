@@ -60,7 +60,7 @@
     <img src="https://img.shields.io/static/v1?message=Steam&logo=steam&label=&color=black&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="steam"  />
   </a>
 
-   <a href="https://github.com/user-attachments/files/22708675/CV-Ibrahim.Emre.BAS.pdf" target="_blank">
+   <a href="https://github.com/user-attachments/files/30670433/CV_Ibrahim_Emre_BAS.pdf" target="_blank">
     <img src="https://img.shields.io/static/v1?message=Resume&logo=&label=&color=black&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="resume"  />
   </a>
 
