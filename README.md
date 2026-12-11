@@ -1,31 +1,8 @@
-<div align="center" style="display: flex; align-items: center; gap: 100px;">
-  <div>
-    <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=4500&pause=9999999999&color=fb7e14&background=00060000&center=true&vCenter=true&width=512&height=36&lines=Ibrahim+Emre+Bas" alt="Typing SVG" /></a></p>
-    <p><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=16&duration=4500&pause=5000&color=fb7e14&background=00060000&center=true&vCenter=true&width=256&height=32&lines=Game+Developer" alt="Typing SVG" /></a></p>
-  </div>
-</div>
+# Ibrahim Emre Bas
 
-###
+**Junior Game Developer** · Unity & Source Engine
 
-###
-
-<p align="center"><img src="https://github.com/user-attachments/assets/2801153b-1390-49f9-82fb-a600800931da" width="48"/> <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=3000&pause=5000&color=F70000FF&background=00060000&center=true&vCenter=true&width=128&height=36&lines=Stats" alt="Typing SVG" /></a>   <img src="https://github.com/user-attachments/assets/2801153b-1390-49f9-82fb-a600800931da" width="48"/></p>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=ibrahiimbas&locale=en&mode=daily&theme=chartreuse-dark&hide_border=true&order=3" height="125" alt="streak graph"  />
-</div>
-
-
-
-
-
-###
-
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
-
-<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=24&duration=3000&pause=5000&color=fb7e14&background=00060000&center=true&vCenter=true&width=256&height=32&lines=Contact+Me" alt="Typing SVG" /></a>
+I'm a recent Computer Engineering graduate and an independent game developer. I build games in Unity and create mods for Source-engine titles like Half-Life 2. You can try my games and mods on my github, itch.io and steam workshop page. My goal is to make fun, polished, and useful experiences for players and fellow developers.
 
 ###
 
