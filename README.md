@@ -2,7 +2,7 @@
 
 **Junior Game Developer** · Unity & Source Engine
 
-I'm a recent Computer Engineering graduate and an independent game developer. I build games in Unity and create mods for Source-engine titles like Half-Life 2. You can try my games and mods on my github, itch.io and steam workshop page. My goal is to make fun, polished, and useful experiences for players and fellow developers.
+I'm a recent Computer Engineering graduate and an independent game developer. I build games in Unity and create mods for Source-engine titles like Half-Life 2. You can try my games and mods on my github, itch.io and steam workshop page. My goal is to make fun, polished, and useful experiences for players and developers.
 
 ###
 
